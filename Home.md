@@ -22,5 +22,6 @@ Componentes presentes no equipamento:
 ### Separador de bombas (1) 
 
 
-![G](https://user-images.githubusercontent.com/88776406/184631155-b3926afc-379c-4901-b24c-ef8a5ca9481f.png)
+
+![G (2)](https://user-images.githubusercontent.com/88776406/184632240-7f165bbe-9ae6-4010-8552-f3ad015c53fa.png)
 
