@@ -25,6 +25,6 @@
 
 ![G (3)](https://user-images.githubusercontent.com/88776406/184643081-125539ed-3614-4e6c-9a8e-31a9ad8025df.png)
 
-# [Next](https://github.com/GustavoGP5/TCC-Senai2022/wiki/Equipamentos-que-ser%C3%A3o-utilizados)
+## [Next](https://github.com/GustavoGP5/TCC-Senai2022/wiki/Equipamentos-que-ser%C3%A3o-utilizados)
 
-# [First Page](https://github.com/GustavoGP5/TCC-Senai2022)
+## [First Page](https://github.com/GustavoGP5/TCC-Senai2022)
