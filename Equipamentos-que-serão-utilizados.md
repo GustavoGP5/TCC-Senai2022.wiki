@@ -4,7 +4,7 @@
 
 ## [IHM](https://blog.kalatec.com.br/o-que-e-ihm/)
 
-### [Return](https://github.com/GustavoGP5/TCC-Senai2022/wiki/Componentes-presentes-no-equipamento)
+# [Return](https://github.com/GustavoGP5/TCC-Senai2022/wiki/Componentes-presentes-no-equipamento)
 
 
 
