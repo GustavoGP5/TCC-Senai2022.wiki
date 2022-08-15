@@ -1,5 +1,4 @@
 # TCC
-Componentes presentes no equipamento:
 
 ### [Hydroblock P500](https://www.meritocomercial.com.br/bomba-periferica-ksb-hydrobloc-p-500-ng-05-cv-monofasica-127220v-20230091002-p1020088)/ Motor Monofásico/ M1 (1)
 
