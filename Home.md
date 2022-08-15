@@ -26,4 +26,4 @@ Componentes presentes no equipamento:
 
 ![G (3)](https://user-images.githubusercontent.com/88776406/184643081-125539ed-3614-4e6c-9a8e-31a9ad8025df.png)
 
-#[Return](https://github.com/GustavoGP5/TCC-Senai2022)
+# [Return](https://github.com/GustavoGP5/TCC-Senai2022)
