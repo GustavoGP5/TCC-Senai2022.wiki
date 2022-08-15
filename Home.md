@@ -1,21 +1,21 @@
 # TCC
 Componentes presentes no equipamento:
 
-### Hydroblock P500/ Motor Monofásico/ M1
+### [Hydroblock P500](https://www.meritocomercial.com.br/bomba-periferica-ksb-hydrobloc-p-500-ng-05-cv-monofasica-127220v-20230091002-p1020088)/ Motor Monofásico/ M1
 
-### Bomba modelo 17201402/ Motor de indução monofásico/ M2
+### [Bomba modelo 17201402](https://www.meritocomercial.com.br/sistema-de-pressurizacao-dancor-smart-jet-cp-4r-13-monofasica-220v-4001001009569-p1055018?tsid=42&gclid=EAIaIQobChMIrdqN5N3I-QIVmUVIAB1RWQkQEAQYASABEgLd6PD_BwE)/ Motor de indução monofásico/ M2
 
-### Hydroblock P1000/ Motor trifásico/ M3
+### [Hydroblock P1000](https://www.bombashopping.com.br/ksb-hydrobloc-p-1000t-10-cv-trif-0000000037006/p)/ Motor trifásico/ M3
 
-### 1 Disjuntor tripolar steck s-s225/ Q1 
+### 1 [Disjuntor tripolar steck s-s225](https://www.jhshopping.com.br/MLB-2005827392-disjuntor-motor-tripolar-20a25a-s-s225-steck-_JM)/ Q1 
 
-### 3 Dps-Spw 275-20 WEG/ F1, F2 e F3
+### 3 [Dps-Spw 275-20 WEG](https://www.weg.net/catalog/weg/BR/pt/Automa%C3%A7%C3%A3o-e-Controle-Industrial/Controls/Prote%C3%A7%C3%A3o-de-Circuitos-El%C3%A9tricos/Dispositivo-de-Prote%C3%A7%C3%A3o-de-Surto/Dispositivos-de-Prote%C3%A7%C3%A3o-Contra-Surtos-SPW-para-Aplica%C3%A7%C3%B5es-em-Corrente-Alternada-ou-Cont%C3%ADnua/Protetores-SPW---Corrente-Alternada/PROTETOR-SURTOS-SPW02-275-20/p/14827873)/ F1, F2 e F3
 
-### 1 Relê de nível 72.01.8.240.0000 Finder/ K2
+### 1 [Relê de nível 72.01.8.240.0000 Finder](https://www.eletropecas.com/Produto/rele-de-controle-finder-720182400000)/ K2
 
-### 1 DR SDR-4P-40A Steck/ Q2
+### 1 [DR SDR-4P-40A Steck](https://www.cetti.com.br/interruptor-dr-tetrapolar-40a-steck-sdr-44030)/ Q2
 
-### 1 Disjuntor Bipolar/ SD-2P Steck
+### 1 [Disjuntor Bipolar SD-2P Steck](https://www.magazineluiza.com.br/disjuntor-bipolar-2p-2-polos-din-sd-curva-c-de-80a-steck/p/cbc1318d9h/cj/didi/)
 
 ### 1 Relê de falta de fase 70.61.8.400.0000
 
