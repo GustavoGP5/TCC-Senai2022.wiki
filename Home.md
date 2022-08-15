@@ -17,7 +17,7 @@ Componentes presentes no equipamento:
 
 ###  [Disjuntor Bipolar SD-2P Steck](https://www.magazineluiza.com.br/disjuntor-bipolar-2p-2-polos-din-sd-curva-c-de-80a-steck/p/cbc1318d9h/cj/didi/) (1)
 
-###  [Relê de monitoramento sequência e falta de fase trifásico 70.61.8.400.0000](https://proesi.com.br/7061-84000000-rele-finder-de-monitoramento-de-sequencia-e-falta-de-fase-6a.html) (1)
+###  [Relê de monitoramento sequência e falta de fase trifásico 70.61.8.400.0000](https://www.eletropecas.com/Produto/rele-de-monitoramento-trifasico-finder-706184000000) (1)
 
 ### Separador de bombas (1) 
 
