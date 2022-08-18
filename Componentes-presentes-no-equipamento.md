@@ -20,6 +20,8 @@
 
 ### Separador de bombas (1) 
 
+### Sensores de nível por peso (Entradas B (B1) (B2) (B3)) respectivamente posicionadas a partir dos sensores (tanque superior e inferior)
+
 
 
 
