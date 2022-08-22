@@ -22,6 +22,8 @@
 
 ### Sensores de nível por peso (Entradas B (B1) (B2) (B3)) respectivamente posicionadas a partir dos sensores (tanque superior e inferior)
 
+### [Boia de nível](https://anauger.com.br/o-que-e-boia-de-nivel-e-como-funciona/)
+
 
 
 
