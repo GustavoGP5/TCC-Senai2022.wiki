@@ -6,7 +6,7 @@
 
 ### [Filtro de Água](https://www.amazon.com.br/Filtro-Lorenzetti-7411325-Transparente-Pequeno/dp/B076JLP3VB/ref=asc_df_B076JLP3VB/?tag=googleshopp00-20&linkCode=df0&hvadid=379765457684&hvpos=&hvnetw=g&hvrand=2821595526559511405&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9074235&hvtargid=pla-812213117463&psc=1)
 
-### [Caixa (transparente) para montagem do painel]()
+### [Caixa (transparente) para montagem do painel](https://www.cetti.com.br/caixa-de-passagem-e-distribuicao-300x220x148light-sex322a-steck)
 
 ## [Return](https://github.com/GustavoGP5/TCC-Senai2022/wiki/Componentes-presentes-no-equipamento)
 
