@@ -2,7 +2,7 @@
 
 ### [Hydroblock P500](https://www.meritocomercial.com.br/bomba-periferica-ksb-hydrobloc-p-500-ng-05-cv-monofasica-127220v-20230091002-p1020088)/ Motor Monofásico/ M1 (1)
 
-### [Bomba modelo 17201402](https://www.meritocomercial.com.br/sistema-de-pressurizacao-dancor-smart-jet-cp-4r-13-monofasica-220v-4001001009569-p1055018?tsid=42&gclid=EAIaIQobChMIrdqN5N3I-QIVmUVIAB1RWQkQEAQYASABEgLd6PD_BwE)/ Motor de indução monofásico/ M2 (1)
+### [Bomba modelo 17201402](https://www.ricardobombas.com.br/pressurizador-dancor-smart-jet-350w-14-cv-220v-monofasica-para-ate-3-banheiros/prod-5505657/)/ Motor de indução monofásico/ M2 (1)
 
 ### [Hydroblock P1000](https://www.bombashopping.com.br/ksb-hydrobloc-p-1000t-10-cv-trif-0000000037006/p)/ Motor trifásico/ M3 (1)
 
